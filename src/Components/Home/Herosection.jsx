@@ -5,6 +5,8 @@ import { FlipWords } from "../ui/flip-words";
 import Image from "next/image";
 import myImage from '../../../public/shubham.jpg'
 
+//Herosection
+
 function Herosection() {
 
   const id = "contact"
