@@ -4,13 +4,12 @@ import React, { useState, useEffect } from "react";
 import { motion } from "motion/react";
 
 export function ColourfulText({ text, className = "" }) {
-  const colors = Array(10).fill("rgb(35, 206, 250)"); // All same for now
+  const colors = Array(10).fill("rgb(35, 206, 250)"); 
 
   const [mounted, setMounted] = useState(false);
   const [currentColors, setCurrentColors] = useState(colors);
   const [count, setCount] = useState(0);
 
-  // Only run on client to avoid SSR mismatch
   useEffect(() => {
     setMounted(true);
   }, []);

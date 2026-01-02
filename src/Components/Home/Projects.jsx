@@ -1,4 +1,4 @@
-import React from "react";
+
 import Image from "next/image";
 import Project1 from "../../../public/project1.jpg";
 import Project2 from "../../../public/project2.jpg";

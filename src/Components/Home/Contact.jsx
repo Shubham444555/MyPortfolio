@@ -1,5 +1,4 @@
 "use client";
-import React from "react";
 import { FaFacebook, FaInstagram, FaWhatsapp } from "react-icons/fa";
 
 function Contact() {

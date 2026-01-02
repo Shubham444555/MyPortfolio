@@ -1,6 +1,5 @@
 "use client";
 
-import React from "react";
 import AuroraText from "../Ui/AuroraText";
 
 function Navbar() {

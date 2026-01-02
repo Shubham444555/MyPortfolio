@@ -1,5 +1,4 @@
 "use client";
-import React from "react";
 import { SiReact, SiJavascript } from "react-icons/si";
 import { CgWebsite } from "react-icons/cg";
 import { FaGithub } from "react-icons/fa";

@@ -1,5 +1,4 @@
 "use client";
-import React from "react";
 import { ScrollVelocityContainer, ScrollVelocityRow } from "../Ui/ScrollVelocityRow";
 import Image from "next/image";
 import Html from "../../../public/html.png";

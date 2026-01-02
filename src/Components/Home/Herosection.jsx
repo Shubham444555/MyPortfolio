@@ -1,7 +1,6 @@
 "use client";
-import React from "react";
 import { ColourfulText } from "../Ui/colorful-text";
-import { FlipWords } from "../ui/flip-words";
+import { FlipWords } from "../Ui/flip-words";
 import Image from "next/image";
 import myImage from '../../../public/shubham.jpg'
 

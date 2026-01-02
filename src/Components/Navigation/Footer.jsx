@@ -1,4 +1,4 @@
-import React from "react";
+
 import { FaFacebook, FaGithub, FaWhatsapp } from "react-icons/fa";
 import { FiMail, FiMapPin, FiPhoneCall } from "react-icons/fi";
 
